@@ -1,76 +1,25 @@
-<h1 align="center">Hi, I'm Jatin Kumar Agrawal</h1>
+<div align="center">
+  <h1>Jatin Kumar Agrawal</h1>
+  <p><strong>B.Tech Computer Science &amp; Engineering · NIT Warangal</strong></p>
+  <p><i>Focused on building reliable software, sharpening algorithmic thinking, and exploring applied AI.</i></p>
+</div>
 
-<h3 align="center">Computer Science Undergraduate @ NIT Warangal</h3>
-
-<p align="center">
-  <a href="https://jatinkumaragrawal.com.np/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/Jatin-A03">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-</p>
+I am a Computer Science undergraduate at **NIT Warangal** interested in **Software Development**, **Problem Solving**, and **Artificial Intelligence**. I enjoy translating core computer science fundamentals into clean, practical systems and continuously improving through building and algorithmic practice.
 
 ---
 
-### About Me
+### Technical Skills
 
-- Undergraduate student pursuing B.Tech in Computer Science and Engineering at **NIT Warangal**.
-- Interested in Software Engineering and Full-Stack Development.
-- Practising Data Structures and Algorithms through LeetCode and Codeforces.
-- Enjoy building practical projects and exploring new technologies.
-- Always learning, building and improving.
-
----
-
-### Tech Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,js" alt="Languages" />
-</p>
-
-**Web Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express" alt="Web Development" />
-</p>
-
-**Database & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode" alt="Database & Tools" />
-</p>
+| Category | Technologies |
+| --- | --- |
+| **Programming Languages** | <img src="https://skillicons.dev/icons?i=cpp,c,python,js" alt="C++, C, Python, JavaScript" /> |
+| **Web Development** | <img src="https://skillicons.dev/icons?i=html,css,bootstrap" alt="HTML, CSS, Bootstrap" /> |
+| **Backend &amp; Databases** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB, MySQL" /> |
+| **Tools &amp; Platforms** | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" /> |
 
 ---
 
-### Featured Projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [ProductHub](https://github.com/Jatin-A03/ProductHub) | Full-stack e-commerce and product management platform. | Node.js, Express.js, MongoDB |
-| Task Tracker | Personal productivity app with task management and progress tracking. | HTML, CSS, JavaScript |
-| Portfolio | My personal developer portfolio. | HTML, CSS, JavaScript |
-
----
-
-### Competitive Programming
-
-<p>
-  <a href="https://leetcode.com/u/A_Jatin/">
-    <img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="https://codeforces.com/profile/A_Jatin">
-    <img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
-  </a>
-</p>
-
-Regularly practising problem-solving and participating in coding contests.
-
----
-
-### GitHub Statistics
+### Coding Activity
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jatin-A03&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Stats" />
@@ -79,6 +28,15 @@ Regularly practising problem-solving and participating in coding contests.
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Jatin-A03&theme=transparent&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/A_Jatin/">
+    <img height="165" src="https://leetcard.jacoblin.cool/A_Jatin?theme=transparent&font=Inter" alt="LeetCode Stats" />
+  </a>
+  <a href="https://codeforces.com/profile/A_Jatin">
+    <img height="165" src="https://codeforces-readme-stats.vercel.app/api/card?username=A_Jatin&theme=transparent" alt="Codeforces Stats" />
+  </a>
 </p>
 
 ---
@@ -94,14 +52,19 @@ Regularly practising problem-solving and participating in coding contests.
 ### Connect With Me
 
 <p align="center">
-  <a href="https://github.com/Jatin-A03">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://www.linkedin.com/in/jatin-kumar-agrawal">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://jatinkumaragrawal.com.np/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-</p>
-
-<p align="center">
-  <i>Building, learning and solving problems — one commit at a time.</i>
+  <a href="https://leetcode.com/u/A_Jatin/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://codeforces.com/profile/A_Jatin">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a>
+  <a href="mailto:jatin0305a@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
