@@ -1,66 +1,85 @@
-# Hello, I'm Jatin Kumar Agrawal! 👋
+\<h1 align="center">Hi, I'm Jatin Kumar Agrawal\</h1>
 
-I am a Computer Science undergraduate at the **National Institute of Technology, Warangal (NITW)**. I am currently in a phase of deep technical growth, focusing on the intersection of strong algorithmic foundations and modern full-stack development. I am passionate about the process of learning by building and I am focused on crafting software that is both clean and performant.
+\<h3 align="center">Computer Science Undergraduate @ NIT Warangal\</h3>
 
----
-
-### 🛠 Tech Stack
-I am constantly expanding my toolkit to solve diverse problems across the development lifecycle:
-
-#### **Languages & Logic**
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-#### **Web & Mobile Development**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-#### **Databases & Architecture**
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+\<p align="center">
+&#x20; \<a href="[https://jatinkumaragrawal.com.np/](https://jatinkumaragrawal.com.np/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Jatin-A03](https://github.com/Jatin-A03)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-### 💡 Currently Deepening My Knowledge In
-*   **DSA & Competitive Programming:** Refining problem-solving skills using C++ to build efficient, high-performance systems.
-*   **Mobile Development:** Leveraging **React Native & Expo** for cross-platform solutions.
-*   **Artificial Intelligence & Machine Learning:** Exploring Python-based AI/ML frameworks to integrate intelligent features into real-world applications.
+### About Me
+
+- Undergraduate student pursuing B.Tech in Computer Science and Engineering at **NIT Warangal**.
+- Interested in Software Engineering and Full-Stack Development.
+- Practising Data Structures and Algorithms through LeetCode and Codeforces.
+- Enjoy building practical projects and exploring new technologies.
+- Always learning, building and improving.
 
 ---
 
-### 🚀 Technical Focus
-*   **Algorithmic Foundations:** Deepening my proficiency in **Data Structures and Algorithms (DSA)** to build efficient, high-performance systems.
-*   **Full-Stack Development:** Evolving my expertise in building seamless web and mobile experiences.
-*   **Engineering Philosophy:** I prioritize writing modular, maintainable, and well-documented code.
-*   **Collaboration:** I thrive in team environments, eager to contribute to meaningful projects, solve complex challenges, and grow alongside experienced developers.
+### Tech Stack
+
+**Languages**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=cpp,c,python,js](https://skillicons.dev/icons?i=cpp,c,python,js)" /> \</p>
+
+**Web Development**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express](https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express)" /> \</p>
+
+**Database & Tools**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode](https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode)" /> \</p>
 
 ---
 
-### 📈 GitHub Stats
-<div align="center">
-  
-  <!-- Main Stats Card -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Jatin-A03&show_icons=true&theme=gruvbox&hide_border=true&count_private=true" width="45%" />
+### Featured Projects
 
-  <!-- Top Languages Card -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jatin-A03&layout=compact&theme=gruvbox&hide_border=true" width="45%" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-  <!-- Streak Stats Card -->
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Jatin-A03&theme=gruvbox&hide_border=true" />
-
-</div>
+| Project                                               | Description                                                           | Technologies                 |
+| ----------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------- |
+| [ProductHub](https://github.com/Jatin-A03/ProductHub) | Full-stack e-commerce and product management platform.                | Node.js, Express.js, MongoDB |
+| Task Tracker                                          | Personal productivity app with task management and progress tracking. | HTML, CSS, JavaScript        |
+| Portfolio                                             | My personal developer portfolio.                                      | HTML, CSS, JavaScript        |
 
 ---
 
-### 📫 Let's Connect
-I am always open to discussing new projects, internships, or collaborative opportunities.
-*   **LinkedIn:** [linkedin.com/in/jatin-kumar-agrawal](https://www.linkedin.com/in/jatin-kumar-agrawal)
-*   **Email:** [jatin0305a@gmail.com](mailto:jatin0305a@gmail.com)
+### Competitive Programming
+
+\<p>
+&#x20; \<a href="[https://leetcode.com/](https://leetcode.com/u/A_Jatin/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
+&#x20; \</a>
+&#x20; \<a href="[https://codeforces.com/](https://codeforces.com/profile/A_Jatin)">
+&#x20;   \<img src="[https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+Regularly practising problem-solving and participating in coding contests.
+
+---
+
+### GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Jatin-A03&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Jatin-A03\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Jatin-A03&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Jatin-A03\&layout=compact\&theme=transparent\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Jatin-A03&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=Jatin-A03\&theme=transparent\&hide_border=true)" /> \</p>
+
+---
+
+### Contribution Activity
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/Jatin-A03/Jatin-A03/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Jatin-A03/Jatin-A03/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake Animation" /> \</p>
+
+---
+
+### Connect With Me
+
+\<p align="center">   \<a href="[https://github.com/Jatin-A03](https://github.com/Jatin-A03)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://jatinkumaragrawal.com.np/](https://jatinkumaragrawal.com.np/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   \<i>Building, learning and solving problems — one commit at a time.\</i> \</p>
